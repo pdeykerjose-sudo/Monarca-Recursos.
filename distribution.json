@@ -1,0 +1,41 @@
+{
+  "cdnLauncher": "",
+  "cdnCache": "https://raw.githubusercontent.com/pdeykerjose-sudo/Monarca-Recursos./main",
+  "cacheMode": [],
+  "rss": "",
+  "versionHash": "",
+  "packageName": "com.touch.mobile.dark",
+  "projectName": "Monarca Roleplay",
+  "servers": [
+    {
+      "id": 1,
+      "show": true,
+      "version": "",
+      "icon": "",
+      "events": [],
+      "slot": 0,
+      "bonus": false,
+      "name": "Monarca Roleplay",
+      "description": "Servidor oficial",
+      "address": "170.62.202.93:7792",
+      "sampVersion": ""
+    }
+  ],
+  "launcher": {
+    "appVersion": "",
+    "name": "",
+    "hash": "",
+    "bytes": 0,
+    "size": ""
+  },
+  "filesContinue": [],
+  "cache": [
+    {
+      "id": 1,
+      "name": "prueba.txt",
+      "path": ".",
+      "bytes": [87],
+      "gpu": ""
+    }
+  ]
+}
